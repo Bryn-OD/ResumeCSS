@@ -1,0 +1,22 @@
+h1 {
+Text-align:center;
+Background-color: Green;
+}
+
+img {
+Max-width: 500px;
+Max-height: 400px;
+Float:left;
+}
+
+p, h2 {
+margin:20px;
+}
+
+@media(min-width: 412px) {
+body {grid-area: 1/ span 6;}
+}
+
+@media(min-width: 1920px) {
+body {grid-area: 1/ span 4;}
+}

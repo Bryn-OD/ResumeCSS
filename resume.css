@@ -1,0 +1,32 @@
+h1 {
+Background-color: Blue;
+Text-align:center;
+Line-height: 80px;
+Top:0;
+Color: white;
+}
+
+h2 {
+Color: Green;
+}
+
+
+a:hover {
+Color: Orange;
+}
+
+i {
+Color: gray;
+}
+
+body {
+
+}
+
+@media(min-width: 412px) {
+body {grid-area: 1/ span 6;}
+}
+
+@media(min-width: 1920px) {
+body {grid-area: 1/ span 4;}
+}
